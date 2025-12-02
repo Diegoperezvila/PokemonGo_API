@@ -12,33 +12,20 @@ const REGION_ORDER = [
 ];
 
 let allPokemons = []; // Array que contendrá TODOS los Pokémon cargados
-const pokemonsByRegion = {}; // Objeto para almacenar Pokémon agrupados por región (acceso rápido)
+const pokemonsByRegion = {}; // Objeto para almacenar Pokémon agrupados por región
 
-/**
- * Función de inicialización para cargar todos los archivos JSON de las regiones.
- * Se ejecuta una sola vez al inicio (cold start de la función serverless en Vercel).
- */
+// Función de inicialización para cargar todos los archivos JSON de las regiones.
 function loadPokemonData() {
-  // Evitar recargar datos si la función se mantiene "caliente" en Vercel
   if (allPokemons.length > 0) return; 
 
   console.log('Cargando datos de Pokémon...');
   
   REGION_ORDER.forEach(region => {
-    
-    // Si la región es 'sin_identificar', se inicializa con un array vacío.
-    if (region === 'sin_identificar') {
-        pokemonsByRegion[region] = [];
-        return; 
-    }
-
     const filename = `${region}.json`;
     
-    // ** Construcción de la ruta para Vercel: asume que los JSON están en /regiones/ **
     const filePath = path.join(process.cwd(), 'regiones', filename);
     
     try {
-      // Leer el archivo de forma síncrona
       const data = fs.readFileSync(filePath, 'utf8');
       const regionPokemons = JSON.parse(data);
       
@@ -71,27 +58,14 @@ function loadPokemonData() {
   console.log(`Carga finalizada. Total de Pokémon cargados: ${allPokemons.length}`);
 }
 
-
-/**
- * Función de utilidad para normalizar el nombre:
- * 1. Convierte a minúsculas.
- * 2. Descompone caracteres acentuados.
- * 3. Elimina acentos (caracteres diacríticos).
- * 4. Elimina cualquier otro carácter que no sea letra o número (ej: espacios, guiones).
- * Esto permite búsquedas flexibles como 'charmeleon' para 'Charmeleon' o 'nidoranhembra' para 'Nidoran Hembra'.
- */
 const normalizeName = (name) => 
   name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, '');
 
 
-// Cargar los datos antes de inicializar las rutas y exportar la app.
 loadPokemonData(); 
 
 
-// ----------------------------------------------------------------------
 // RUTA 1: Devolver todos los Pokémon ordenados por regiones
-// GET /api/pokemons
-// ----------------------------------------------------------------------
 app.get('/api/pokemons', (req, res) => {
   const sortedResult = {};
   
@@ -106,23 +80,16 @@ app.get('/api/pokemons', (req, res) => {
     }
   });
 
-  res.json({
-    message: 'Lista de todos los Pokémon agrupada y ordenada por regiones.',
-    // Filtra para mostrar solo las regiones que tienen Pokémon cargados
-    regions_order: REGION_ORDER.filter(r => sortedResult[r] && sortedResult[r].length > 0),
-    data: sortedResult,
-  });
+  res.json(sortedResult);
 });
 
 
-// ----------------------------------------------------------------------
 // RUTA 2: Devolver solo los Pokémon de una región específica
-// GET /api/pokemons/region/:regionName
-// ----------------------------------------------------------------------
+
 app.get('/api/pokemons/region/:regionName', (req, res) => {
   const regionName = normalizeName(req.params.regionName);
 
-  // 1. Validar que la región exista en nuestra lista maestra
+  // Validar que la región exista en nuestra lista maestra
   if (!REGION_ORDER.includes(regionName)) {
     return res.status(404).json({ 
       error: 'Región no válida', 
@@ -130,10 +97,10 @@ app.get('/api/pokemons/region/:regionName', (req, res) => {
     });
   }
 
-  // 2. Obtener los datos pre-cargados
+  // Obtener los datos pre-cargados
   const filteredPokemons = pokemonsByRegion[regionName] || [];
 
-  // 3. Manejar caso de región vacía
+  // Manejar caso de región vacía
   if (filteredPokemons.length === 0) {
     return res.status(404).json({
       message: `No se encontraron Pokémon para la región: ${regionName.toUpperCase()} (El archivo JSON no se cargó o está vacío).`,
@@ -141,20 +108,11 @@ app.get('/api/pokemons/region/:regionName', (req, res) => {
     });
   }
 
-  // 4. Devolver resultado (ya está ordenado por ID si se cargó correctamente)
-  // Nota: Si el array 'pokemonsByRegion[regionName]' se modificara después de la carga, 
-  // habría que volver a ordenar aquí, pero asumimos que es estático.
-  res.json({
-    message: `Pokémon encontrados en la región de ${regionName.toUpperCase()}`,
-    data: filteredPokemons,
-  });
+  res.json(filteredPokemons);
 });
 
 
-// ----------------------------------------------------------------------
 // RUTA 3: Devolver un solo Pokémon por su nombre
-// GET /api/pokemons/name/:pokemonName
-// ----------------------------------------------------------------------
 app.get('/api/pokemons/name/:pokemonName', (req, res) => {
   const searchName = normalizeName(req.params.pokemonName);
 
@@ -172,11 +130,7 @@ app.get('/api/pokemons/name/:pokemonName', (req, res) => {
   }
 
   // Devolver el Pokémon
-  res.json({
-    message: `Pokémon encontrado: ${foundPokemon.nombre}`,
-    data: foundPokemon,
-  });
+  res.json(foundPokemon);
 });
 
-// Exportar la instancia de Express para que Vercel la use como función serverless
 module.exports = app;
