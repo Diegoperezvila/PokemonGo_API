@@ -2,6 +2,7 @@
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
+const cors = require('cors');
 
 const app = express();
 
@@ -64,6 +65,7 @@ const normalizeName = (name) =>
 
 loadPokemonData(); 
 
+app.use(cors());
 
 // RUTA 1: Devolver todos los Pokémon ordenados por regiones
 app.get('/api/pokemons', (req, res) => {
