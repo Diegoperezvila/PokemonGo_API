@@ -1,0 +1,40 @@
+[
+  {
+    "id": 808,
+    "nombre": "Meltan",
+    "tipo_coleccion": "Singular",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["acero"],
+        "evoluciona_a": [
+          {
+            "numero": 809,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 809,
+    "nombre": "Melmetal",
+    "tipo_coleccion": "Singular",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["acero"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 808,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,1812 @@
+[
+  {
+    "id": 810,
+    "nombre": "Grookey",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["planta"],
+        "evoluciona_a": [
+          {
+            "numero": 811,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 811,
+    "nombre": "Thwackey",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["planta"],
+        "evoluciona_a": [
+          {
+            "numero": 812,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 810,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 812,
+    "nombre": "Rillaboom",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["planta"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 811,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["planta"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 813,
+    "nombre": "Scorbunny",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["fuego"],
+        "evoluciona_a": [
+          {
+            "numero": 814,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 814,
+    "nombre": "Raboot",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["fuego"],
+        "evoluciona_a": [
+          {
+            "numero": 815,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 813,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 815,
+    "nombre": "Cinderace",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["fuego"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 814,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["fuego"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 816,
+    "nombre": "Sobble",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "evoluciona_a": [
+          {
+            "numero": 817,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 817,
+    "nombre": "Drizzile",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "evoluciona_a": [
+          {
+            "numero": 818,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 816,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 818,
+    "nombre": "Inteleon",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 817,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 819,
+    "nombre": "Skwovet",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["normal"],
+        "evoluciona_a": [
+          {
+            "numero": 820,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 820,
+    "nombre": "Greedent",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["normal"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 819,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 821,
+    "nombre": "Rookidee",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["volador"],
+        "evoluciona_a": [
+          {
+            "numero": 822,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 822,
+    "nombre": "Corvisquire",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["volador"],
+        "evoluciona_a": [
+          {
+            "numero": 823,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 821,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 823,
+    "nombre": "Corviknight",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["volador", "acero"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 822,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["volador", "acero"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 824,
+    "nombre": "Blipbug",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["bicho"],
+        "evoluciona_a": [
+          {
+            "numero": 825,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 825,
+    "nombre": "Dottler",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["bicho", "psiquico"],
+        "evoluciona_a": [
+          {
+            "numero": 826,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 824,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 826,
+    "nombre": "Orbeetle",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["bicho", "psiquico"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 825,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 827,
+    "nombre": "Nickit",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro"],
+        "evoluciona_a": [
+          {
+            "numero": 828,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 828,
+    "nombre": "Thievul",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 827,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 829,
+    "nombre": "Gossifleur",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["planta"],
+        "evoluciona_a": [
+          {
+            "numero": 830,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 830,
+    "nombre": "Eldegoss",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["planta"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 829,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 831,
+    "nombre": "Wooloo",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["normal"],
+        "evoluciona_a": [
+          {
+            "numero": 832,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 832,
+    "nombre": "Dubwool",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["normal"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 831,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 833,
+    "nombre": "Chewtle",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "evoluciona_a": [
+          {
+            "numero": 834,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 834,
+    "nombre": "Drednaw",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua", "roca"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 833,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 835,
+    "nombre": "Yamper",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["electrico"],
+        "evoluciona_a": [
+          {
+            "numero": 836,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 836,
+    "nombre": "Boltund",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["electrico"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 835,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 837,
+    "nombre": "Rolycoly",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["roca"],
+        "evoluciona_a": [
+          {
+            "numero": 838,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 838,
+    "nombre": "Carkol",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["roca", "fuego"],
+        "evoluciona_a": [
+          {
+            "numero": 839,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 837,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 839,
+    "nombre": "Coalossal",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["roca", "fuego"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 838,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 840,
+    "nombre": "Applin",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["planta", "dragon"],
+        "evoluciona_a": [
+          {
+            "numero": 841,
+            "forma": ["normal"]
+          },
+          {
+            "numero": 842,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 841,
+    "nombre": "Flapple",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["planta", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 840,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": false,
+        "tipos": ["planta", "dragon"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 842,
+    "nombre": "Appletun",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["planta", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 840,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": false,
+        "tipos": ["planta", "dragon"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 843,
+    "nombre": "Silicobra",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["tierra"],
+        "evoluciona_a": [
+          {
+            "numero": 844,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 844,
+    "nombre": "Sandaconda",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["tierra"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 843,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 845,
+    "nombre": "Cramorant",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["volador", "agua"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 846,
+    "nombre": "Arrokuda",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "evoluciona_a": [
+          {
+            "numero": 847,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 847,
+    "nombre": "Barraskewda",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["agua"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 846,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 848,
+    "nombre": "Toxel",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["electrico", "veneno"],
+        "evoluciona_a": [
+          {
+            "numero": 849,
+            "forma": ["agudo", "grave"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 849,
+    "nombre": "Toxtricity",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "agudo": {
+        "variocolor": true,
+        "tipos": ["electrico", "veneno"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 848,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "grave": {
+        "variocolor": true,
+        "tipos": ["electrico", "veneno"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 848,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["electrico", "veneno"],
+        "img": "_f3",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 850,
+    "nombre": "Sizzlipede",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["fuego", "bicho"],
+        "evoluciona_a": [
+          {
+            "numero": 851,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 851,
+    "nombre": "Centiskorch",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["fuego", "bicho"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 850,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["fuego", "bicho"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 852,
+    "nombre": "Clobbopus",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["lucha"],
+        "evoluciona_a": [
+          {
+            "numero": 853,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 853,
+    "nombre": "Grapploct",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["lucha"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 852,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 854,
+    "nombre": "Sinistea",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "falsificada": {
+        "variocolor": true,
+        "tipos": ["fantasma"],
+        "evoluciona_a": [
+          {
+            "numero": 855,
+            "forma": ["falsificada"]
+          }
+        ],
+        "evoluciona_de": null
+      },
+      "genuina": {
+        "variocolor": true,
+        "tipos": ["fantasma"],
+        "img": "_f2",
+        "evoluciona_a": [
+          {
+            "numero": 855,
+            "forma": ["genuina"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 855,
+    "nombre": "Polteageist",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "falsificada": {
+        "variocolor": true,
+        "tipos": ["fantasma"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 854,
+            "forma": ["falsificada"]
+          }
+        ]
+      },
+      "genuina": {
+        "variocolor": true,
+        "tipos": ["fantasma"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 854,
+            "forma": ["genuina"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 856,
+    "nombre": "Hatenna",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["psiquico"],
+        "evoluciona_a": [
+          {
+            "numero": 857,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 857,
+    "nombre": "Hattrem",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["psiquico"],
+        "evoluciona_a": [
+          {
+            "numero": 858,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 856,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 858,
+    "nombre": "Hatterene",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["psiquico", "hada"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 857,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["psiquico", "hada"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 859,
+    "nombre": "Impidimp",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro", "hada"],
+        "evoluciona_a": [
+          {
+            "numero": 860,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 860,
+    "nombre": "Morgrem",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro", "hada"],
+        "evoluciona_a": [
+          {
+            "numero": 861,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 859,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 861,
+    "nombre": "Grimmsnarl",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro", "hada"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 860,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["siniestro", "hada"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 862,
+    "nombre": "Obstagoon",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro", "normal"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 264,
+            "forma": ["galar"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 863,
+    "nombre": "Perrserker",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["acero"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 52,
+            "forma": ["galar"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 864,
+    "nombre": "Cursola",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["fantasma"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 222,
+            "forma": ["galar"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 865,
+    "nombre": "Sirfetch'd",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["lucha"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 83,
+            "forma": ["galar"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 866,
+    "nombre": "Mr. Rime",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["hielo", "psiquico"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 122,
+            "forma": ["galar"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 867,
+    "nombre": "Runerigus",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["tierra", "fantasma"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 562,
+            "forma": ["galar"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 868,
+    "nombre": "Milcery",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["hada"],
+        "evoluciona_a": { "numero": [869], "forma": ["normal"] },
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 869,
+    "nombre": "Alcremie",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["hada"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 868,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax": {
+        "variocolor": true,
+        "tipos": ["hada"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 870,
+    "nombre": "Falinks",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["lucha"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 871,
+    "nombre": "Pincurchin",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["electrico"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 872,
+    "nombre": "Snom",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["hielo", "bicho"],
+        "evoluciona_a": { "numero": [873], "forma": ["normal"] },
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 873,
+    "nombre": "Frosmoth",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["hielo", "bicho"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 872,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 874,
+    "nombre": "Stonjourner",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["roca"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 875,
+    "nombre": "Eiscue",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["hielo"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 876,
+    "nombre": "Indeedee",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "macho": {
+        "variocolor": true,
+        "tipos": ["psiquico", "normal"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "hembra": {
+        "variocolor": true,
+        "tipos": ["psiquico", "normal"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 877,
+    "nombre": "Morpeko",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "saciado": {
+        "variocolor": true,
+        "tipos": ["electrico", "siniestro"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "voraz": {
+        "variocolor": true,
+        "tipos": ["electrico", "siniestro"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 878,
+    "nombre": "Cufant",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["acero"],
+        "evoluciona_a": [
+          {
+            "numero": 879,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 879,
+    "nombre": "Copperajah",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["acero"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 878,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 880,
+    "nombre": "Dracozolt",
+    "tipo_coleccion": "Básico",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["electrico", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 881,
+    "nombre": "Arctozolt",
+    "tipo_coleccion": "Básico",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["electrico", "hielo"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 882,
+    "nombre": "Dracovish",
+    "tipo_coleccion": "Básico",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["agua", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 883,
+    "nombre": "Arctovish",
+    "tipo_coleccion": "Básico",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["agua", "hielo"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 884,
+    "nombre": "Duraludon",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["acero", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 885,
+    "nombre": "Dreepy",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["dragon", "fantasma"],
+        "evoluciona_a": [
+          {
+            "numero": 886,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 886,
+    "nombre": "Drakloak",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["dragon", "fantasma"],
+        "evoluciona_a": [
+          {
+            "numero": 887,
+            "forma": ["normal"]
+          }
+        ],
+        "evoluciona_de": [
+          {
+            "numero": 885,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 887,
+    "nombre": "Dragapult",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["dragon", "fantasma"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 886,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 888,
+    "nombre": "Zacian",
+    "tipo_coleccion": "Legendario",
+    "disponible": true,
+    "formas": {
+      "guerrero-avezado": {
+        "variocolor": true,
+        "tipos": ["hada"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "espada-suprema": {
+        "variocolor": true,
+        "tipos": ["hada", "acero"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 889,
+    "nombre": "Zamazenta",
+    "tipo_coleccion": "Legendario",
+    "disponible": true,
+    "formas": {
+      "guerrero-avezado": {
+        "variocolor": true,
+        "tipos": ["lucha"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "escudo-supremo": {
+        "variocolor": true,
+        "tipos": ["lucha", "acero"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 890,
+    "nombre": "Eternatus",
+    "tipo_coleccion": "Legendario",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["veneno", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "dinamax-infinito": {
+        "variocolor": false,
+        "tipos": ["veneno", "dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 891,
+    "nombre": "Kubfu",
+    "tipo_coleccion": "Singular",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["lucha"],
+        "evoluciona_a": [
+          { "numero": 892, "forma": ["brusco"] },
+          { "numero": 892, "forma": ["fluido"] }
+        ],
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 892,
+    "nombre": "Urshifu",
+    "tipo_coleccion": "Singular",
+    "disponible": false,
+    "formas": {
+      "brusco": {
+        "variocolor": true,
+        "tipos": ["lucha", "siniestro"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 891,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "fluido": {
+        "variocolor": true,
+        "tipos": ["lucha", "agua"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 891,
+            "forma": ["normal"]
+          }
+        ]
+      },
+      "gigamax-brusco": {
+        "variocolor": true,
+        "tipos": ["lucha", "siniestro"],
+        "img": "_f3",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "gigamax-fluido": {
+        "variocolor": true,
+        "tipos": ["lucha", "agua"],
+        "img": "_f4",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 893,
+    "nombre": "Zarude",
+    "tipo_coleccion": "Singular",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["siniestro", "planta"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 894,
+    "nombre": "Regieleki",
+    "tipo_coleccion": "Legendario",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["electrico"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 895,
+    "nombre": "Regidrago",
+    "tipo_coleccion": "Legendario",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["dragon"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 896,
+    "nombre": "Glastrier",
+    "tipo_coleccion": "Legendario",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["hielo"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 897,
+    "nombre": "Spectrier",
+    "tipo_coleccion": "Legendario",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["fantasma"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 898,
+    "nombre": "Calyrex",
+    "tipo_coleccion": "Legendario",
+    "disponible": false,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["psiquico", "planta"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "jinete-glaciar": {
+        "variocolor": false,
+        "tipos": ["psiquico", "hielo"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      },
+      "jinete-espectral": {
+        "variocolor": false,
+        "tipos": ["psiquico", "fantasma"],
+        "img": "_f3",
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  }
+]

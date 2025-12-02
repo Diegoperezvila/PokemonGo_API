@@ -1,0 +1,132 @@
+[
+  {
+    "id": 899,
+    "nombre": "Wyrdeer",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["normal", "psiquico"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 900,
+    "nombre": "Kleavor",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["bicho", "roca"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  },
+  {
+    "id": 901,
+    "nombre": "Ursaluna",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["tierra", "normal"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 217,
+            "forma": ["normal"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 902,
+    "nombre": "Basculegion",
+    "tipo_coleccion": "Básico",
+    "disponible": false,
+    "formas": {
+      "macho": {
+        "variocolor": true,
+        "tipos": ["agua", "fantasma"],
+        "evoluciona_a": false,
+        "evoluciona_de": [
+          {
+            "numero": 550,
+            "forma": ["raya-blanca"]
+          }
+        ]
+      },
+      "hembra": {
+        "variocolor": false,
+        "tipos": ["agua", "fantasma"],
+        "img": "_f2",
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 550,
+            "forma": ["raya-blanca"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 903,
+    "nombre": "Sneasler",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["lucha", "veneno"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 215,
+            "forma": ["hisui"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 904,
+    "nombre": "Overqwil",
+    "tipo_coleccion": "Básico",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": true,
+        "tipos": ["siniestro", "veneno"],
+        "evoluciona_a": null,
+        "evoluciona_de": [
+          {
+            "numero": 211,
+            "forma": ["hisui"]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 905,
+    "nombre": "Enamorus",
+    "tipo_coleccion": "Legendario",
+    "disponible": true,
+    "formas": {
+      "normal": {
+        "variocolor": false,
+        "tipos": ["hada", "volador"],
+        "evoluciona_a": null,
+        "evoluciona_de": null
+      }
+    }
+  }
+]
