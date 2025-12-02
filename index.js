@@ -1,4 +1,3 @@
-// index.js
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
@@ -14,9 +13,7 @@ const REGION_ORDER = [
 let allPokemons = []; // Almacena todos los Pokémon
 const pokemonsByRegion = {}; // Almacena Pokémon agrupados por región
 
-/**
- * Función para cargar todos los archivos JSON de las regiones.
- */
+// Función para cargar todos los archivos JSON de las regiones.
 function loadPokemonData() {
   // Solo cargamos los datos una vez si ya están cargados
   if (allPokemons.length > 0) return; 
@@ -24,13 +21,8 @@ function loadPokemonData() {
   console.log('Cargando datos de Pokémon...');
   
   REGION_ORDER.forEach(region => {
-    if (region === 'sin_identificar') {
-      pokemonsByRegion[region] = [];
-      return;
-    }
 
     const filename = `${region}.json`;
-    // Usar 'process.cwd()' es más robusto para entornos serverless como Vercel
     const filePath = path.join(process.cwd(), filename);
     
     try {
@@ -69,14 +61,11 @@ const normalizeName = (name) =>
   name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, '');
 
 
-// Cargar los datos. En Vercel, esto se ejecutará una vez en el "cold start".
+// Cargar los datos.
 loadPokemonData(); 
 
 
-// ----------------------------------------------------------------------
 // RUTA 1: Devolver todos los Pokémon ordenados por regiones
-// GET /api/pokemons
-// ----------------------------------------------------------------------
 app.get('/api/pokemons', (req, res) => {
   const sortedResult = {};
   
@@ -97,10 +86,8 @@ app.get('/api/pokemons', (req, res) => {
   });
 });
 
-// ----------------------------------------------------------------------
+
 // RUTA 2: Devolver solo los Pokémon de una región específica
-// GET /api/pokemons/region/:regionName
-// ----------------------------------------------------------------------
 app.get('/api/pokemons/region/:regionName', (req, res) => {
   const regionName = normalizeName(req.params.regionName);
 
@@ -128,10 +115,8 @@ app.get('/api/pokemons/region/:regionName', (req, res) => {
   });
 });
 
-// ----------------------------------------------------------------------
+
 // RUTA 3: Devolver un solo Pokémon por su nombre
-// GET /api/pokemons/name/:pokemonName
-// ----------------------------------------------------------------------
 app.get('/api/pokemons/name/:pokemonName', (req, res) => {
   const searchName = normalizeName(req.params.pokemonName);
 
@@ -152,5 +137,4 @@ app.get('/api/pokemons/name/:pokemonName', (req, res) => {
   });
 });
 
-// Vercel busca el módulo exportado para crear el punto de entrada de la función serverless.
 module.exports = app;
